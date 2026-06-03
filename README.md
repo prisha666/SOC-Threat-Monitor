@@ -1,6 +1,6 @@
 # 🛡️ SOC Threat Monitor: Network Intrusion Detection Pipeline
 
-[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://YOUR-STREAMLIT-APP-LINK-HERE)
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://soc-threat-monitor-ngt7avabyzarohasmdssja.streamlit.app)
 
 ## Project Overview
 This project is an automated Security Operations Center (SOC) dashboard built to detect malicious network traffic. It utilizes a Machine Learning pipeline to analyze bulk server logs and identify cyber attacks in real-time. 
