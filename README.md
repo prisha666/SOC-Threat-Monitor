@@ -8,7 +8,7 @@ This project is an automated Security Operations Center (SOC) dashboard built to
 ## The "Zero-Day" Methodology & Evaluation
 To ensure the model performs in real-world cybersecurity environments, I implemented a strict holdout testing methodology using the **NSL-KDD dataset**.
 
-* **Internal Validation (99.9% Accuracy):** The model was trained using an 80/20 stratified split on the primary training data. The Random Forest pipeline successfully mapped known attack signatures with near-perfect precision.
+* **Internal Validation:** The model was trained using an 80/20 stratified split on the primary training data. The Random Forest pipeline successfully mapped known attack signatures with near-perfect precision.
 * **Zero-Day Threat Testing:** In cybersecurity, the true test of a system is how it handles unseen threats. For the web application, I completely held back the `KDDTest+` dataset, which intentionally contains **14 brand-new attack types** that the model was never trained on. The web app successfully generalizes to identify these anomalous payloads.
 
 ## Methodology & Tech Stack
